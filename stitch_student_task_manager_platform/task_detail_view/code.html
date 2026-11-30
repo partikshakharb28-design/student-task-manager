@@ -1,0 +1,495 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-background":"#dfe2f1","surface-container-highest":"#313540","on-error-container":"#ffdad6","on-secondary-fixed":"#07006c","on-tertiary-fixed-variant":"#5516be","tertiary-fixed-dim":"#d0bcff","surface-container":"#1c1f2a","surface-dim":"#0f131d","on-primary-container":"#ede0ff","inverse-surface":"#dfe2f1","error-container":"#93000a","tertiary-container":"#7645e0","background":"#0f131d","primary-fixed":"#eaddff","surface-container-lowest":"#0a0e18","secondary-fixed":"#e1e0ff","inverse-on-surface":"#2c303b","surface-tint":"#d2bbff","surface-container-low":"#171b26","on-secondary-container":"#b0b2ff","on-tertiary-container":"#ece1ff","surface-bright":"#353944","surface":"#0f131d","primary-fixed-dim":"#d2bbff","on-tertiary-fixed":"#23005c","on-surface-variant":"#ccc3d8","secondary-fixed-dim":"#c0c1ff","on-secondary":"#1000a9","on-primary-fixed-variant":"#5a00c6","surface-container-high":"#262a35","surface-variant":"#313540","secondary-container":"#3131c0","on-surface":"#dfe2f1","tertiary":"#d0bcff","primary":"#d2bbff","on-error":"#690005","inverse-primary":"#732ee4","on-primary-fixed":"#25005a","on-tertiary":"#3c0091","on-secondary-fixed-variant":"#2f2ebe","primary-container":"#7c3aed","tertiary-fixed":"#e9ddff","outline":"#958da1","error":"#ffb4ab","secondary":"#c0c1ff","on-primary":"#3f008e","outline-variant":"#4a4455"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","gutter":"1.5rem","margin":"2rem","space-xs":"0.25rem","gutter-mobile":"1rem","space-lg":"1.5rem","margin-mobile":"1rem","space-sm":"0.5rem","space-xl":"2.5rem"},"fontFamily":{"code":["monospace"],"title":["Plus Jakarta Sans"],"body-sm":["Manrope"],"headline-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-md":["Manrope"],"label-md":["Plus Jakarta Sans"],"display":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"body-lg":["Manrope"],"headline-lg":["Plus Jakarta Sans"]},"fontSize":{"code":["0.8125rem",{"lineHeight":"1.4","fontWeight":"500"}],"title":["1.125rem",{"lineHeight":"1.45","letterSpacing":"-0.005em","fontWeight":"600"}],"body-sm":["0.8125rem",{"lineHeight":"1.5","fontWeight":"400"}],"headline-sm":["1.25rem",{"lineHeight":"1.4","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.25","letterSpacing":"0.01em","fontWeight":"600"}],"body-md":["0.9375rem",{"lineHeight":"1.55","fontWeight":"400"}],"label-md":["0.75rem",{"lineHeight":"1.2","letterSpacing":"0.02em","fontWeight":"600"}],"display":["3rem",{"lineHeight":"1.15","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-md":["1.5rem",{"lineHeight":"1.3","letterSpacing":"-0.015em","fontWeight":"600"}],"label-sm":["0.6875rem",{"lineHeight":"1.15","letterSpacing":"0.04em","fontWeight":"700"}],"headline-lg-mobile":["1.75rem",{"lineHeight":"1.25","letterSpacing":"-0.015em","fontWeight":"700"}],"body-lg":["1.125rem",{"lineHeight":"1.6","fontWeight":"400"}],"headline-lg":["2.25rem",{"lineHeight":"1.2","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 h-16 z-50 bg-surface-container-low/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]"><div class="w-full h-16 px-gutter flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md min-w-[260px]"><img alt="TaskEdu Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAxYA3YmzP4Ac4dXZ6zBE12-h39iIg36lFFKlbs0aad5HboeQSezpDh-AaWApd5oKKDCASWEG_n7UF4ZfvuWtZCgXjOF48oJKDV7bDktPoB5VIJOqeVsckh5xJpWrgG7fI8HOf_fTi7x5cAEx-pLUZ7d3a_rpmSh-9qkA-9bgylKSm31RhxXPdusS8D4KQIBHexorIqWH3Lk6l-nS2NJ_8IFF32FnzWOM_29yLt_P0p"><div class="flex flex-col"><span class="font-title text-title leading-tight text-on-surface tracking-tight">TaskEdu</span><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Student Workstation</span></div></div><div class="flex-1 max-w-2xl"><div class="relative flex items-center w-full"><span class="material-symbols-outlined absolute left-space-md text-outline select-none pointer-events-none text-xl">search</span><input class="w-full pl-11 pr-space-md py-space-xs bg-surface-container-lowest rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="Search assignments, courses, exam dates..." type="text"></div></div><div class="flex items-center gap-space-md justify-end min-w-[320px]"><button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-gradient-to-r from-primary-container to-tertiary-container text-on-primary-container font-label-lg text-label-lg shadow-[0_0_16px_rgba(124,58,237,0.35)] hover:shadow-[0_0_24px_rgba(124,58,237,0.55)] transition-all" type="button"><span class="material-symbols-outlined text-lg leading-none">add</span><span>New Task</span></button><div class="relative"><button class="w-9 h-9 flex items-center justify-center rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span></button><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-low"></span></div><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrB5naXvSNyGH9Cm7iAWslTKm61pZ_5VMe3ChNNB661TWf9ZJ_yFRDSa69CH4ujAVPbpHjbg5i5SaqUPLazzsMk-__wz-rilggPkHXarnYon72KXxmAC8J0b76Af1yxxLIbkmFvMBjgNcMmqeiTN9a1mcUO9X_mfa9hkVXTwDJywylwG5OJNo2jrokivoGHAxfLlQr4ybZvII_I29ZKIBzZ59aixndy9Ajq60Zuw8"><div class="hidden xl:flex flex-col"><span class="font-label-lg text-label-lg text-on-surface leading-tight">Partiksha Lin</span><span class="font-label-sm text-label-sm text-outline">CS &amp; AI '26</span></div></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-low/95 backdrop-blur-xl z-40 flex flex-col justify-between p-gutter"><div class="flex flex-col gap-space-xl"><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline px-space-md mb-space-xs">Academic Core</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container shadow-[0_0_16px_rgba(124,58,237,0.25)] font-label-lg"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dashboard" href="#"><span class="material-symbols-outlined text-xl">space_dashboard</span><span>Dashboard</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container shadow-[0_0_16px_rgba(124,58,237,0.25)] font-label-lg" data-path="task-list" href="#"><span class="material-symbols-outlined text-xl">checklist</span><span>Task List</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="courses-and-tags" href="#"><span class="material-symbols-outlined text-xl">school</span><span>Courses &amp; Tags</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="calendar-and-deadlines" href="#"><span class="material-symbols-outlined text-xl">calendar_clock</span><span>Calendar / Deadlines</span></a></nav></div><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-outline px-space-md mb-space-xs">Preferences</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-label-lg"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="settings" href="#"><span class="material-symbols-outlined text-xl">settings</span><span>Settings</span></a></nav></div></div><div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-outline">Term Sprint</span><span class="font-label-lg text-label-lg text-primary">Week 8 of 15</span></div><span class="material-symbols-outlined text-primary text-xl">bolt</span></div></aside><div class="pl-64"><main class="w-full pt-16 px-gutter bg-surface min-h-screen"><div class="flex flex-col w-full pb-margin">
+<!-- Breadcrumbs & Meta Nav -->
+<div class="flex items-center justify-between py-space-sm mb-space-sm text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-space-xs">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-base">checklist</span>
+<span>Tasks</span>
+</a>
+<span class="text-outline select-none">/</span>
+<span class="text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer">CS 301</span>
+<span class="text-outline select-none">/</span>
+<span class="text-primary font-semibold">Lab 3: Raft Consensus</span>
+</div>
+<div class="flex items-center gap-space-sm text-outline font-code text-code">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>SYNCED CANVAS LMS</span>
+<span>•</span>
+<span>ASSIGNMENT_ID #8942-DS</span>
+</div>
+</div>
+<!-- Main Title Bar Banner -->
+<div class="relative bg-surface-container rounded-xl p-space-lg mb-space-lg shadow-xl overflow-hidden">
+<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-primary-container/10 blur-3xl pointer-events-none"></div>
+<div class="relative flex flex-col xl:flex-row xl:items-start justify-between gap-space-lg">
+<div class="flex-1 flex flex-col gap-space-md">
+<!-- Badges Ribbon -->
+<div class="flex flex-wrap items-center gap-space-xs">
+<!-- Status -->
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+            In Progress
+          </span>
+<!-- Priority -->
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-error-container/40 text-error font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs">local_fire_department</span>
+            Urgent Priority
+          </span>
+<!-- Course -->
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs">hub</span>
+            CS 301 — Distributed Systems
+          </span>
+<!-- Weight -->
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs text-primary">analytics</span>
+            Grade Weight: 20%
+          </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-tight">
+          Lab 3: Raft Consensus Algorithm Implementation
+        </h1>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-wrap items-center gap-space-xs self-start shrink-0">
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30 transition-all font-label-lg text-label-lg shadow-sm" id="markCompletedBtn">
+<span class="material-symbols-outlined text-lg leading-none" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span id="completeStatusText">Mark Completed</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface transition-colors font-label-lg text-label-lg shadow-sm">
+<span class="material-symbols-outlined text-lg leading-none">edit</span>
+<span>Edit Task</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-on-surface transition-colors shadow-sm" title="Share with Study Group">
+<span class="material-symbols-outlined text-lg">group_add</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-high hover:bg-error-container/50 text-error hover:text-on-error-container transition-colors shadow-sm" title="Delete Task">
+<span class="material-symbols-outlined text-lg">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Two-Column Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Primary Content (65% / 8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- 1. Countdown Widget -->
+<div class="relative bg-surface-container-low rounded-xl p-space-lg shadow-lg overflow-hidden flex flex-col md:flex-row md:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-xl animate-pulse">timer</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-error font-bold">Hard Submission Deadline</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<div class="font-display text-display font-code tracking-tight text-on-surface" id="countdownClock">04<span class="text-primary">:</span>27<span class="text-primary">:</span>07</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm">remains</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Due today at 5:00 PM EST (Nov 14, 2024)</p>
+</div>
+<div class="md:max-w-xs flex flex-col gap-space-xs bg-surface-container-lowest p-space-md rounded-lg">
+<div class="flex items-center gap-1.5 text-error font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-base">warning</span>
+<span>Policy Advisory</span>
+</div>
+<p class="font-body-sm text-body-sm text-outline leading-snug">
+            Late submissions penalized <strong class="text-on-surface">10% per 24 hours</strong>. Auto-grader locks permanently after 48h.
+          </p>
+</div>
+</div>
+<!-- 2. Task Overview & Rubric Notes -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">description</span>
+<h2 class="font-title text-title text-on-surface">Task Overview &amp; Rubric Notes</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Stanford Raft Spec v4</span>
+</div>
+<div class="bg-surface-container p-space-md rounded-lg text-on-surface-variant font-body-md text-body-md leading-relaxed flex flex-col gap-space-sm">
+<p>
+            Implement a complete leader election and log replication consensus engine conforming to the original Ongaro &amp; Ousterhout Raft paper specification. The module must reliably maintain state across arbitrary asynchronous network drops.
+          </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm mt-space-xs">
+<div class="bg-surface-container-high/60 p-space-xs px-space-sm rounded text-left">
+<span class="font-label-sm text-label-sm text-primary block">Test Suite A</span>
+<span class="font-body-sm text-body-sm text-on-surface">Leader Failover &lt; 500ms</span>
+</div>
+<div class="bg-surface-container-high/60 p-space-xs px-space-sm rounded text-left">
+<span class="font-label-sm text-label-sm text-primary block">Test Suite B</span>
+<span class="font-body-sm text-body-sm text-on-surface">Split-brain Prevention</span>
+</div>
+<div class="bg-surface-container-high/60 p-space-xs px-space-sm rounded text-left">
+<span class="font-label-sm text-label-sm text-primary block">Test Suite C</span>
+<span class="font-body-sm text-body-sm text-on-surface">Log Compaction Snapshot</span>
+</div>
+</div>
+</div>
+<!-- Submission Instructions Callout -->
+<div class="flex items-start gap-space-md p-space-md rounded-lg bg-surface-container-high">
+<span class="material-symbols-outlined text-tertiary text-2xl shrink-0 mt-0.5">terminal</span>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface">Submission Protocol</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Submit zipped repository via university <strong class="text-primary font-semibold">Gradescope (Autograder v2)</strong> by 5:00 PM. Confirm that <code class="font-code text-code text-on-primary-container bg-primary-container/30 px-1 py-0.5 rounded">go test -race -run 3A/3B</code> passes cleanly without race conditions.
+            </p>
+</div>
+</div>
+</div>
+<!-- 3. Subtasks & Milestones Interactive Checklist -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-lg flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">fact_check</span>
+<h2 class="font-title text-title text-on-surface">Subtasks &amp; Milestones</h2>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-lg text-label-lg text-on-surface" id="subtaskCounter">4 of 5 completed</span>
+<span class="font-code text-code px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-bold" id="subtaskPercent">80%</span>
+</div>
+</div>
+<!-- Progress bar line -->
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container transition-all duration-300" id="subtaskProgressBar" style="width: 80%;"></div>
+</div>
+<!-- Check items list -->
+<div class="flex flex-col gap-space-xs mt-space-xs" id="subtasksList">
+<!-- Item 1 -->
+<label class="group flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input checked="" class="subtask-checkbox mt-1 w-4 h-4 rounded bg-surface-container-highest accent-primary-container cursor-pointer" data-id="1" type="checkbox">
+<div class="flex-1 flex flex-col">
+<span class="subtask-label font-body-md text-body-md text-outline line-through">Part 1A: Setup Raft state struct and timer loops</span>
+<span class="font-label-sm text-label-sm text-emerald-400">Completed yesterday</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">drag_indicator</span>
+</label>
+<!-- Item 2 -->
+<label class="group flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input checked="" class="subtask-checkbox mt-1 w-4 h-4 rounded bg-surface-container-highest accent-primary-container cursor-pointer" data-id="2" type="checkbox">
+<div class="flex-1 flex flex-col">
+<span class="subtask-label font-body-md text-body-md text-outline line-through">Part 1B: Implement RequestVote RPC and candidate elections</span>
+<span class="font-label-sm text-label-sm text-emerald-400">Completed yesterday</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">drag_indicator</span>
+</label>
+<!-- Item 3 -->
+<label class="group flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input checked="" class="subtask-checkbox mt-1 w-4 h-4 rounded bg-surface-container-highest accent-primary-container cursor-pointer" data-id="3" type="checkbox">
+<div class="flex-1 flex flex-col">
+<span class="subtask-label font-body-md text-body-md text-outline line-through">Part 2A: Implement AppendEntries RPC and heartbeat ticker</span>
+<span class="font-label-sm text-label-sm text-emerald-400">Completed today, 9:15 AM</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">drag_indicator</span>
+</label>
+<!-- Item 4 -->
+<label class="group flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input checked="" class="subtask-checkbox mt-1 w-4 h-4 rounded bg-surface-container-highest accent-primary-container cursor-pointer" data-id="4" type="checkbox">
+<div class="flex-1 flex flex-col">
+<span class="subtask-label font-body-md text-body-md text-outline line-through">Part 2B: Run election safety tests (20 runs passed)</span>
+<span class="font-label-sm text-label-sm text-emerald-400">Completed today, 11:30 AM</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">drag_indicator</span>
+</label>
+<!-- Item 5 -->
+<label class="group flex items-start gap-space-md p-space-sm rounded-lg bg-surface-container/60 hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input class="subtask-checkbox mt-1 w-4 h-4 rounded bg-surface-container-highest accent-primary-container cursor-pointer" data-id="5" type="checkbox">
+<div class="flex-1 flex flex-col">
+<span class="subtask-label font-body-md text-body-md text-on-surface font-medium">Part 3: Test network partition recovery &amp; leader re-election</span>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs bg-primary-container/20 text-primary font-semibold">Active Sprint</span>
+<span class="font-label-sm text-label-sm text-outline">Failing on partition healing condition</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">drag_indicator</span>
+</label>
+</div>
+<button class="flex items-center gap-space-xs text-primary hover:text-tertiary-fixed font-label-md text-label-md transition-colors mt-space-xs self-start">
+<span class="material-symbols-outlined text-base">add</span>
+<span>Add Custom Subtask</span>
+</button>
+</div>
+<!-- 4. Attached Resources & Academic Artifacts -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">folder_shared</span>
+<h2 class="font-title text-title text-on-surface">Attached Resources &amp; Course Materials</h2>
+</div>
+<span class="font-label-sm text-label-sm text-outline">3 items attached</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm">
+<!-- Resource 1 -->
+<a class="group p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between gap-space-sm" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-error text-2xl">picture_as_pdf</span>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">open_in_new</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors block line-clamp-1">Raft Extended Paper</span>
+<span class="font-body-sm text-body-sm text-outline">PDF • 18 Pages • Ongaro</span>
+</div>
+</a>
+<!-- Resource 2 -->
+<a class="group p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between gap-space-sm" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-tertiary text-2xl">code_blocks</span>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">open_in_new</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors block line-clamp-1">Course Git Starter Repo</span>
+<span class="font-body-sm text-body-sm text-outline">github.com/cs301/lab3</span>
+</div>
+</a>
+<!-- Resource 3 -->
+<a class="group p-space-md rounded-lg bg-surface-container hover:bg-surface-container-high transition-all flex flex-col justify-between gap-space-sm" href="#">
+<div class="flex items-start justify-between">
+<span class="material-symbols-outlined text-secondary text-2xl">video_camera_front</span>
+<span class="material-symbols-outlined text-outline group-hover:text-on-surface text-lg">open_in_new</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors block line-clamp-1">Office Hours Zoom Link</span>
+<span class="font-body-sm text-body-sm text-outline">TAs: Lin &amp; Vance</span>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- Right Column: Metadata & Productivity Panel (35% / 4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- 1. Academic Details Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-lg flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">school</span>
+<h2 class="font-title text-title text-on-surface">Academic Details</h2>
+</div>
+<!-- Instructor Profile Snippet -->
+<div class="flex items-center gap-space-md p-space-sm rounded-lg bg-surface-container">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Close up academic portrait of Professor David Miller in a university study office with bookshelves and warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvcoHbUdKT6JVY0j1-t4_YjOhiYoZ5mAWtkP8AliYPW8U0rJX5F8E4qtniY6L_B8_NI5Hmu0DL7zmIMWungymnujoFELu1S2kTPsZB1EYwvKn7DtX72okDk9CIa1dZ3cQoG0PH4d4JNf4WGAjsQDKS9PJM6sJWBrkN7PIqsLulTEeE7754gVinSKB7YcZxOYxtxJZqXbL659adAVsZcf3GwhNL5056SUMZITqWMYo">
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Prof. David K. Miller</span>
+<span class="font-body-sm text-body-sm text-outline truncate">Systems Architecture Group</span>
+<span class="font-label-sm text-label-sm text-primary mt-0.5">OH: Tuesdays 2:00 - 4:00 PM</span>
+</div>
+</div>
+<!-- Time & Metric Matrix -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Estimated Time</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">12.0h</span>
+<span class="font-body-sm text-body-sm text-outline mt-0.5">Budgeted</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Time Logged</span>
+<span class="font-headline-sm text-headline-sm text-primary mt-1">9.5h</span>
+<span class="font-body-sm text-body-sm text-emerald-400 mt-0.5">79% invested</span>
+</div>
+</div>
+<!-- Pomodoro / Focus Timer Widget -->
+<div class="p-space-md rounded-xl bg-gradient-to-br from-surface-container via-surface-container to-surface-container-high flex flex-col gap-space-sm shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base text-primary">timelapse</span>
+              Deep Focus Session
+            </span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-lowest text-outline" id="pomodoroBadge">Ready</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-display text-display font-code tracking-tight text-on-surface leading-none py-1" id="pomodoroDisplay">25:00</span>
+<span class="font-label-sm text-label-sm text-outline">Sprint Block</span>
+</div>
+<button class="w-full flex items-center justify-center gap-space-xs py-space-xs px-space-md rounded-lg bg-primary-container text-on-primary-container hover:bg-tertiary-container transition-all font-label-lg text-label-lg shadow-[0_0_16px_rgba(124,58,237,0.35)]" id="pomodoroBtn">
+<span class="material-symbols-outlined text-base" id="pomodoroIcon">play_arrow</span>
+<span id="pomodoroBtnText">Start 25m Focus Block</span>
+</button>
+</div>
+</div>
+<!-- 2. Activity & Revision History -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-xl">history</span>
+<h2 class="font-title text-title text-on-surface">Activity &amp; Audit Trail</h2>
+</div>
+<span class="material-symbols-outlined text-outline text-lg cursor-pointer hover:text-on-surface">refresh</span>
+</div>
+<div class="relative flex flex-col gap-space-md pl-4">
+<!-- Timeline Vertical Bar -->
+<div class="absolute left-1.5 top-2 bottom-2 w-0.5 bg-surface-container-highest"></div>
+<!-- Activity Item 1 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-3.5 h-3.5 rounded-full bg-emerald-400 -ml-[7px] mt-1 ring-4 ring-surface-container-low shrink-0"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface leading-tight font-medium">Subtask Part 2B checked off</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">Today, 11:30 AM • Local Workstation</span>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-3.5 h-3.5 rounded-full bg-primary -ml-[7px] mt-1 ring-4 ring-surface-container-low shrink-0"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface leading-tight font-medium">Status moved to 'In Progress'</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">Yesterday, 4:15 PM • Partiksha Lin</span>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest -ml-[7px] mt-1 ring-4 ring-surface-container-low shrink-0"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-on-surface leading-tight font-medium">Task imported from Canvas LMS</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">4 days ago, Oct 10 • Automatic Webhook</span>
+</div>
+</div>
+<!-- Activity Item 4 -->
+<div class="relative flex items-start gap-space-sm">
+<div class="w-3.5 h-3.5 rounded-full bg-surface-container-highest -ml-[7px] mt-1 ring-4 ring-surface-container-low shrink-0"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-md text-body-md text-outline leading-tight">Syllabus item created</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">Sep 01 • Registrar Sync</span>
+</div>
+</div>
+</div>
+<button class="w-full text-center py-space-xs font-label-sm text-label-sm text-outline hover:text-on-surface transition-colors mt-space-xs">
+          View full git &amp; submission log
+        </button>
+</div>
+<!-- Peer Study Buddies card -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="flex -space-x-2">
+<img class="w-7 h-7 rounded-full object-cover ring-2 ring-surface-container-low" data-alt="Avatar portrait of student teammate Alex Chen with glasses in computer lab" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_91YKVBgdiGsbdOZDZU2P3AZZposvaBFjVxTApg7a8wEJXLQhzzKGBDUOTknOWoyznN24PKbhFBOb_cUVqQiGU8hfGYvdN850Msx8ha5l8R0Iv7ljYVUlg-3ePvFDMKTt8BJlclU6JZV5AF8BCADerpPxpD5UOTsw3B7xiu-jWd-h42n-Nq3Kx3xWPLl-kaRflOEdKjNOad50Xp5py3B8KFRCfbJkda8K6InH7EY">
+<img class="w-7 h-7 rounded-full object-cover ring-2 ring-surface-container-low" data-alt="Avatar portrait of study partner Sarah Miller smiling wearing dark hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ_O5lPfDY34az2GfZoczEDlYo5bTWhabUG7MtJYXSqqPNiJGZdNifbnA1ZjqS0iF-VwNXp7v6YNNxg2JsOSySZOvl3hQnhtVlcovcYPhehcAdneY3ZdQI2g8xEwgJAdBp-kHgkp5_vFsdGMaVTMnKFvDv_HZe0FBpnZDnVocpAD09XHD2XER6O9d8TSRE0ChA84FNc8A32UuThCZi3MioWOTxk5eIfLwFpxx9mT4">
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Lab Study Pod</span>
+<span class="font-label-sm text-label-sm text-outline">2 peers also active</span>
+</div>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-primary font-label-sm text-label-sm transition-colors">
+          Ping Pod
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Countdown Timer Logic (4 hours 28 mins from now)
+  (function initDeadlineCountdown() {
+    let secondsLeft = (4 * 3600) + (28 * 60) + 15;
+    const clockEl = document.getElementById('countdownClock');
+
+    setInterval(() => {
+      if (secondsLeft <= 0) return;
+      secondsLeft--;
+      const h = Math.floor(secondsLeft / 3600);
+      const m = Math.floor((secondsLeft % 3600) / 60);
+      const s = secondsLeft % 60;
+      if (clockEl) {
+        clockEl.innerHTML = `${String(h).padStart(2, '0')}<span class="text-primary">:</span>${String(m).padStart(2, '0')}<span class="text-primary">:</span>${String(s).padStart(2, '0')}`;
+      }
+    }, 1000);
+  })();
+
+  // Subtask Progress and Checkbox Behavior
+  (function initSubtasks() {
+    const checkboxes = document.querySelectorAll('.subtask-checkbox');
+    const counterEl = document.getElementById('subtaskCounter');
+    const percentEl = document.getElementById('subtaskPercent');
+    const progressBar = document.getElementById('subtaskProgressBar');
+
+    function updateProgress() {
+      const total = checkboxes.length;
+      let checked = 0;
+      checkboxes.forEach(cb => {
+        const label = cb.closest('label').querySelector('.subtask-label');
+        if (cb.checked) {
+          checked++;
+          label.classList.add('line-through', 'text-outline');
+          label.classList.remove('text-on-surface', 'font-medium');
+        } else {
+          label.classList.remove('line-through', 'text-outline');
+          label.classList.add('text-on-surface', 'font-medium');
+        }
+      });
+
+      const pct = Math.round((checked / total) * 100);
+      if (counterEl) counterEl.textContent = `${checked} of ${total} completed`;
+      if (percentEl) percentEl.textContent = `${pct}%`;
+      if (progressBar) progressBar.style.width = `${pct}%`;
+    }
+
+    checkboxes.forEach(cb => {
+      cb.addEventListener('change', updateProgress);
+    });
+  })();
+
+  // Pomodoro Timer Simulation
+  (function initPomodoro() {
+    const btn = document.getElementById('pomodoroBtn');
+    const btnText = document.getElementById('pomodoroBtnText');
+    const icon = document.getElementById('pomodoroIcon');
+    const display = document.getElementById('pomodoroDisplay');
+    const badge = document.getElementById('pomodoroBadge');
+
+    let isRunning = false;
+    let timerSec = 25 * 60;
+    let interval = null;
+
+    if (!btn) return;
+
+    btn.addEventListener('click', () => {
+      isRunning = !isRunning;
+      if (isRunning) {
+        btnText.textContent = 'Pause Focus Block';
+        icon.textContent = 'pause';
+        badge.textContent = 'Active Sprint';
+        badge.className = 'font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container';
+        
+        interval = setInterval(() => {
+          if (timerSec <= 0) {
+            clearInterval(interval);
+            isRunning = false;
+            btnText.textContent = 'Completed (Take 5m)';
+            badge.textContent = 'Done';
+            return;
+          }
+          timerSec--;
+          const mins = Math.floor(timerSec / 60);
+          const secs = timerSec % 60;
+          display.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }, 1000);
+      } else {
+        clearInterval(interval);
+        btnText.textContent = 'Resume Focus Block';
+        icon.textContent = 'play_arrow';
+        badge.textContent = 'Paused';
+        badge.className = 'font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-lowest text-outline';
+      }
+    });
+  })();
+
+  // Mark Completed Primary Action
+  (function initCompletionToggle() {
+    const completeBtn = document.getElementById('markCompletedBtn');
+    const statusText = document.getElementById('completeStatusText');
+    let isDone = false;
+
+    if (completeBtn) {
+      completeBtn.addEventListener('click', () => {
+        isDone = !isDone;
+        if (isDone) {
+          completeBtn.classList.replace('bg-emerald-500/20', 'bg-emerald-500');
+          completeBtn.classList.replace('text-emerald-300', 'text-on-primary');
+          statusText.textContent = 'Completed!';
+        } else {
+          completeBtn.classList.replace('bg-emerald-500', 'bg-emerald-500/20');
+          completeBtn.classList.replace('text-on-primary', 'text-emerald-300');
+          statusText.textContent = 'Mark Completed';
+        }
+      });
+    }
+  })();
+</script></main></div>
+
+</body></html>
